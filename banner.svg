@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="316" viewBox="0 0 1200 316" role="img" aria-labelledby="title">
+<title id="title">Jeevan M · Software Engineer | Full-Stack &amp; AI</title>
+<style>@media (prefers-reduced-motion:no-preference){.signal{animation:float 8s ease-in-out infinite alternate}}@keyframes float{from{transform:translateY(-6px)}to{transform:translateY(6px)}}</style><defs>
+ <linearGradient id="ink" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#c7d3f6"/></linearGradient>
+ <linearGradient id="wave"><stop stop-color="#6385ff" stop-opacity="0"/><stop offset=".32" stop-color="#6385ff"/><stop offset=".65" stop-color="#bcabff"/><stop offset=".88" stop-color="#906bff"/><stop offset="1" stop-color="#6385ff"/></linearGradient>
+ <radialGradient id="sky"><stop stop-color="#242251"/><stop offset="1" stop-color="#050608"/></radialGradient>
+ <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#abbaff" opacity=".2"/></pattern>
+ <clipPath id="frame"><rect width="1200" height="316" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="1200" height="316" fill="#050608"/>
+<ellipse cx="935" cy="156" rx="490" ry="355" fill="url(#sky)"/>
+<rect x="560" width="640" height="316" fill="url(#grid)"/>
+<g transform="translate(92 0) scale(.925 1)"><g class="signal" stroke="url(#wave)" fill="none" stroke-width="1.6">
+<path opacity="0.38" d="M510 207.0 C710 236.0 780 390.0 932 138.0 S1090 -87.0 1250 142.0"/>
+<path opacity="0.39" d="M510 208.1 C710 227.7 780 385.4 932 140.8 S1090 -79.3 1250 139.0"/>
+<path opacity="0.40" d="M510 209.2 C710 219.3 780 380.8 932 143.5 S1090 -71.6 1250 135.9"/>
+<path opacity="0.41" d="M510 210.4 C710 211.0 780 376.2 932 146.3 S1090 -63.9 1250 132.9"/>
+<path opacity="0.43" d="M510 211.5 C710 202.7 780 371.7 932 149.1 S1090 -56.2 1250 129.8"/>
+<path opacity="0.44" d="M510 212.6 C710 194.3 780 367.1 932 151.9 S1090 -48.5 1250 126.8"/>
+<path opacity="0.45" d="M510 213.8 C710 186.0 780 362.5 932 154.6 S1090 -40.8 1250 123.8"/>
+<path opacity="0.46" d="M510 214.9 C710 177.7 780 357.9 932 157.4 S1090 -33.0 1250 120.7"/>
+<path opacity="0.47" d="M510 216.0 C710 169.3 780 353.3 932 160.2 S1090 -25.3 1250 117.7"/>
+<path opacity="0.48" d="M510 217.1 C710 161.0 780 348.8 932 162.9 S1090 -17.6 1250 114.6"/>
+<path opacity="0.49" d="M510 218.2 C710 152.7 780 344.2 932 165.7 S1090 -9.9 1250 111.6"/>
+<path opacity="0.51" d="M510 219.4 C710 144.3 780 339.6 932 168.5 S1090 -2.2 1250 108.5"/>
+<path opacity="0.52" d="M510 220.5 C710 136.0 780 335.0 932 171.2 S1090 5.5 1250 105.5"/>
+<path opacity="0.53" d="M510 221.6 C710 127.7 780 330.4 932 174.0 S1090 13.2 1250 102.5"/>
+<path opacity="0.54" d="M510 222.8 C710 119.3 780 325.8 932 176.8 S1090 20.9 1250 99.4"/>
+<path opacity="0.55" d="M510 223.9 C710 111.0 780 321.2 932 179.6 S1090 28.6 1250 96.4"/>
+<path opacity="0.56" d="M510 225.0 C710 102.7 780 316.7 932 182.3 S1090 36.3 1250 93.3"/>
+<path opacity="0.57" d="M510 226.1 C710 94.3 780 312.1 932 185.1 S1090 44.0 1250 90.3"/>
+<path opacity="0.59" d="M510 227.2 C710 86.0 780 307.5 932 187.9 S1090 51.8 1250 87.2"/>
+<path opacity="0.60" d="M510 228.4 C710 77.7 780 302.9 932 190.6 S1090 59.5 1250 84.2"/>
+<path opacity="0.61" d="M510 229.5 C710 69.3 780 298.3 932 193.4 S1090 67.2 1250 81.2"/>
+<path opacity="0.62" d="M510 230.6 C710 61.0 780 293.8 932 196.2 S1090 74.9 1250 78.1"/>
+<path opacity="0.63" d="M510 231.8 C710 52.7 780 289.2 932 199.0 S1090 82.6 1250 75.1"/>
+<path opacity="0.64" d="M510 232.9 C710 44.3 780 284.6 932 201.7 S1090 90.3 1250 72.0"/>
+<path opacity="0.66" d="M510 234.0 C710 36.0 780 280.0 932 204.5 S1090 98.0 1250 69.0"/>
+<path opacity="0.67" d="M510 235.1 C710 27.7 780 275.4 932 207.3 S1090 105.7 1250 66.0"/>
+<path opacity="0.68" d="M510 236.2 C710 19.3 780 270.8 932 210.0 S1090 113.4 1250 62.9"/>
+<path opacity="0.69" d="M510 237.4 C710 11.0 780 266.2 932 212.8 S1090 121.1 1250 59.9"/>
+<path opacity="0.70" d="M510 238.5 C710 2.7 780 261.7 932 215.6 S1090 128.8 1250 56.8"/>
+<path opacity="0.71" d="M510 239.6 C710 -5.7 780 257.1 932 218.4 S1090 136.5 1250 53.8"/>
+<path opacity="0.72" d="M510 240.8 C710 -14.0 780 252.5 932 221.1 S1090 144.2 1250 50.8"/>
+<path opacity="0.74" d="M510 241.9 C710 -22.3 780 247.9 932 223.9 S1090 152.0 1250 47.7"/>
+<path opacity="0.75" d="M510 243.0 C710 -30.7 780 243.3 932 226.7 S1090 159.7 1250 44.7"/>
+<path opacity="0.76" d="M510 244.1 C710 -39.0 780 238.8 932 229.4 S1090 167.4 1250 41.6"/>
+<path opacity="0.77" d="M510 245.2 C710 -47.3 780 234.2 932 232.2 S1090 175.1 1250 38.6"/>
+<path opacity="0.78" d="M510 246.4 C710 -55.7 780 229.6 932 235.0 S1090 182.8 1250 35.5"/>
+<path opacity="0.79" d="M510 247.5 C710 -64.0 780 225.0 932 237.8 S1090 190.5 1250 32.5"/>
+<path opacity="0.80" d="M510 248.6 C710 -72.3 780 220.4 932 240.5 S1090 198.2 1250 29.5"/>
+<path opacity="0.82" d="M510 249.8 C710 -80.7 780 215.8 932 243.3 S1090 205.9 1250 26.4"/>
+<path opacity="0.83" d="M510 250.9 C710 -89.0 780 211.2 932 246.1 S1090 213.6 1250 23.4"/>
+<path opacity="0.84" d="M510 252.0 C710 -97.3 780 206.7 932 248.8 S1090 221.3 1250 20.3"/>
+<path opacity="0.85" d="M510 253.1 C710 -105.7 780 202.1 932 251.6 S1090 229.0 1250 17.3"/>
+<path opacity="0.86" d="M510 254.2 C710 -114.0 780 197.5 932 254.4 S1090 236.8 1250 14.2"/>
+<path opacity="0.87" d="M510 255.4 C710 -122.3 780 192.9 932 257.1 S1090 244.5 1250 11.2"/>
+<path opacity="0.88" d="M510 256.5 C710 -130.7 780 188.3 932 259.9 S1090 252.2 1250 8.2"/>
+<path opacity="0.90" d="M510 257.6 C710 -139.0 780 183.8 932 262.7 S1090 259.9 1250 5.1"/>
+<path opacity="0.91" d="M510 258.8 C710 -147.3 780 179.2 932 265.5 S1090 267.6 1250 2.1"/>
+<path opacity="0.92" d="M510 259.9 C710 -155.7 780 174.6 932 268.2 S1090 275.3 1250 -1.0"/>
+<path opacity="0.93" d="M510 261.0 C710 -164.0 780 170.0 932 271.0 S1090 283.0 1250 -4.0"/>
+</g></g>
+<g font-family="Segoe UI,Arial,sans-serif">
+<path d="M63 75h42" stroke="#839bff" stroke-width="4"/>
+<text x="120" y="82" font-size="20" font-weight="600" letter-spacing="4" fill="#a9bcff">JEEVANM.CV</text>
+<text x="58" y="184" font-size="98" font-weight="700" letter-spacing="-5" fill="url(#ink)">Jeevan M<tspan fill="#906bff">.</tspan></text>
+<text x="64" y="245" font-size="34" fill="#dae1f5">Software Engineer <tspan fill="#839bff">|</tspan> Full-Stack &amp; AI</text>
+</g>
+</g></svg>
