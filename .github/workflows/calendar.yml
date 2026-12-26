@@ -17,7 +17,8 @@ jobs:
       - name: Get the renderer from this commit
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh api "repos/$GITHUB_REPOSITORY/contents/activity.py?ref=$GITHUB_SHA" -H "Accept: application/vnd.github.raw+json" > activity.py
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/contents/activity.py?ref=$GITHUB_SHA" -H "Accept: application/vnd.github.raw+json" > activity.py
       - name: Draw the signed-out calendar
         run: python3 activity.py
       - name: Update the graph only if its data changed
