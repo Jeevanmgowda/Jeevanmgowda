@@ -5,9 +5,11 @@
 
 # Hi, I’m Jeevan M
 
-I build full-stack applications and computer vision tools. My projects use camera footage to help drivers find parking and market data to help investors track Indian IPOs.
+I'm Jeevan, a Computer Science student at BMS Institute of Technology and Management in Bengaluru. I enjoy building products that connect thoughtful interfaces, reliable backend systems and artificial intelligence, and I'm an AI/ML and DevOps enthusiast.
 
-I’m looking for **software engineering internships**. [Explore my portfolio](https://jeevanm.cv) · [Connect on LinkedIn](https://www.linkedin.com/in/jeevan-m-a7aba032b/)
+My work ranges from IPO research platforms and computer vision systems to AI-powered tools and booking applications. On the DevOps side, I have set up continuous integration, end-to-end tests and uptime checks with GitHub Actions.
+
+I'm currently looking for **software engineering internships** where I can contribute to meaningful products and grow as an engineer. [Explore my portfolio](https://jeevanm.cv) · [Connect on LinkedIn](https://www.linkedin.com/in/jeevan-m-a7aba032b/)
 
 ## Featured projects
 
