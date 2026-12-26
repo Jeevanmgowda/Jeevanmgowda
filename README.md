@@ -1,5 +1,5 @@
 <picture>
-  <source media="(prefers-reduced-motion: no-preference)" srcset="./banner.svg">
+  <source media="(prefers-reduced-motion: no-preference)" srcset="./orbit.webp">
   <img src="./banner-static.svg" width="100%" alt="Jeevan M — Software Engineer | Full-Stack &amp; AI">
 </picture>
 
@@ -11,31 +11,47 @@ I’m looking for **software engineering internships**. [Explore my portfolio](h
 
 ## Featured projects
 
-### [IPOLENS](https://github.com/Jeevanmgowda/Ipolens) · Indian IPO markets
+[![IPOLENS · Next.js  /  TypeScript  /  PostgreSQL](./ipolens.svg)](https://github.com/Jeevanmgowda/Ipolens)
 
-Follow an IPO from subscription to allotment. The Next.js server handles market data credentials and caches quotes. A simulated feed lets developers explore the dashboard without a broker account.
+**[IPOLENS](https://github.com/Jeevanmgowda/Ipolens)** · Follow Indian IPOs from subscription to allotment. The server caches market quotes and supports a simulated feed for developers without a broker account.
 
-[Open IPOLENS · sign-in required](https://ipolens-nu.vercel.app/) · [Explore the data flow](https://github.com/Jeevanmgowda/Ipolens#1-architecture)
+[Source code](https://github.com/Jeevanmgowda/Ipolens) · [Open app · sign-in required](https://ipolens-nu.vercel.app/)
 
-### [EcoPark Vision](https://github.com/Jeevanmgowda/Ecopark-Vision-Smart-Parking) · Computer vision
+[![EcoPark Vision · Python  /  OpenCV  /  ONNX](./ecopark-vision.svg)](https://github.com/Jeevanmgowda/Ecopark-Vision-Smart-Parking)
 
-Which spaces are free? Replay a parking lot recording and follow the occupancy count across driver, staff and entrance displays. Compare what the model sees with the original frames.
+**[EcoPark Vision](https://github.com/Jeevanmgowda/Ecopark-Vision-Smart-Parking)** · Replay a parking lot recording and compare the predicted occupancy with the original frames. Drivers, staff and entrance displays share the same space count.
 
-[Browse camera samples](https://ecopark-vision-smart-parking.vercel.app/?library=1) · [Try a replay](https://github.com/Jeevanmgowda/Ecopark-Vision-Smart-Parking#try-a-recording)
+[Source code](https://github.com/Jeevanmgowda/Ecopark-Vision-Smart-Parking) · [Browse camera samples](https://ecopark-vision-smart-parking.vercel.app/?library=1)
 
-### More work
+[![BriefReady · Next.js  /  Gemini  /  Supabase](./briefready.svg)](https://github.com/Jeevanmgowda/HackVortex_BreifReady)
 
-- **[BriefReady](https://github.com/Jeevanmgowda/HackVortex_BreifReady)** turns client messages into briefs with traceable requirements. I led the hackathon team and worked on UX and research. [Try a sample](https://hack-vortex-breif-ready.vercel.app/)
-- **[BookNFeast](https://github.com/Jeevanmgowda/BookNFeast)** uses one Express API to check availability for hotel and restaurant bookings across guest and staff views. [Explore the guest portal](https://booknfeast.vercel.app/)
+**[BriefReady](https://github.com/Jeevanmgowda/HackVortex_BreifReady)** · Turn a client message into a brief that quotes the evidence for each requirement. I led the hackathon team and worked on UX and research.
 
-## Tools I use
+[Source code](https://github.com/Jeevanmgowda/HackVortex_BreifReady) · [Try a sample](https://hack-vortex-breif-ready.vercel.app/)
 
-| Area | Technologies |
-| --- | --- |
-| Frontend | TypeScript, JavaScript, React, Next.js |
-| Backend | Node.js, Express, Python |
-| Data | PostgreSQL, Supabase, SQLite |
-| AI and vision | OpenCV, scikit-learn, ONNX |
+[![BookNFeast · Node.js  /  Express  /  PostgreSQL](./booknfeast.svg)](https://github.com/Jeevanmgowda/BookNFeast)
+
+**[BookNFeast](https://github.com/Jeevanmgowda/BookNFeast)** · Reserve a room and a dinner table for the same stay. A shared Express API checks availability for guests booking online and staff working at reception.
+
+[Source code](https://github.com/Jeevanmgowda/BookNFeast) · [Explore guest portal](https://booknfeast.vercel.app/)
+
+## Tech stack
+
+**Frontend**
+
+![TypeScript](./tags/typescript.svg) ![JavaScript](./tags/javascript.svg) ![React](./tags/react.svg) ![Next.js](./tags/nextjs.svg)
+
+**Backend**
+
+![Node.js](./tags/nodejs.svg) ![Express](./tags/express.svg) ![Python](./tags/python.svg)
+
+**Data**
+
+![PostgreSQL](./tags/postgresql.svg) ![Supabase](./tags/supabase.svg) ![SQLite](./tags/sqlite.svg)
+
+**AI and vision**
+
+![OpenCV](./tags/opencv.svg) ![scikit-learn](./tags/scikit-learn.svg) ![ONNX](./tags/onnx.svg)
 
 ## Contribute to EcoPark Vision
 
@@ -43,8 +59,14 @@ Spot a car the model missed? Share the public clip name, timestamp and expected 
 
 [Contributor guide](https://github.com/Jeevanmgowda/Ecopark-Vision-Smart-Parking/blob/main/CONTRIBUTING.md) · [Browse issues](https://github.com/Jeevanmgowda/Ecopark-Vision-Smart-Parking/issues)
 
+## Achievements
+
+<a href="https://github.com/Jeevanmgowda?achievement=pull-shark&amp;tab=achievements"><img width="24%" alt="Pull Shark" src="./pull-shark.svg"></a><a href="https://github.com/Jeevanmgowda?achievement=pair-extraordinaire&amp;tab=achievements"><img width="24%" alt="Pair Extraordinaire" src="./pair-extraordinaire.svg"></a><a href="https://github.com/Jeevanmgowda?achievement=quickdraw&amp;tab=achievements"><img width="24%" alt="Quickdraw" src="./quickdraw.svg"></a><a href="https://github.com/Jeevanmgowda?achievement=yolo&amp;tab=achievements"><img width="24%" alt="YOLO" src="./yolo.svg"></a>
+
+[See my GitHub achievements](https://github.com/Jeevanmgowda?tab=achievements)
+
 ## GitHub activity
 
-**615 commits** attributed to my account across the four projects above, spanning TypeScript, Python and JavaScript. Snapshot of their default branches on 26 December 2026, before this profile refresh.
+[![Three-dimensional chart of public GitHub contributions by day](./activity.svg)](https://github.com/Jeevanmgowda?tab=overview)
 
-[All repositories](https://github.com/Jeevanmgowda?tab=repositories) · [Portfolio](https://jeevanm.cv) · [LinkedIn](https://www.linkedin.com/in/jeevan-m-a7aba032b/)
+[Refresh history](https://github.com/Jeevanmgowda/Jeevanmgowda/actions/workflows/calendar.yml) · [All repositories](https://github.com/Jeevanmgowda?tab=repositories) · [Portfolio](https://jeevanm.cv) · [LinkedIn](https://www.linkedin.com/in/jeevan-m-a7aba032b/)

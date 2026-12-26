@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="171" viewBox="0 0 960 171">
+<title>BriefReady · Next.js  /  Gemini  /  Supabase</title>
+<defs>
+<radialGradient id="light"><stop stop-color="#b99aff" stop-opacity=".24"/><stop offset="1" stop-color="#b99aff" stop-opacity="0"/></radialGradient>
+<pattern id="mesh" width="56" height="28" patternUnits="userSpaceOnUse"><path d="M0 0L56 28M0 28L56 0" stroke="#b99aff" stroke-width=".8" opacity=".17"/></pattern>
+<clipPath id="box"><rect width="960" height="171" rx="21"/></clipPath>
+</defs>
+<style>@media(prefers-reduced-motion:no-preference){.lift{animation:lift 3s ease-in-out infinite alternate}.scan{animation:scan 4s ease-in-out infinite alternate}}@keyframes lift{to{transform:translateY(-9px)}}@keyframes scan{to{transform:translate(91px,45.5px)}}</style>
+<g clip-path="url(#box)">
+<rect width="960" height="171" fill="#0b1020"/><rect x="560" width="400" height="171" fill="url(#mesh)"/><ellipse cx="786" cy="82" rx="235" ry="162" fill="url(#light)"/>
+<g font-family="Segoe UI, Arial,sans-serif">
+<text x="34" y="85" fill="#b99aff" font-size="26" font-weight="600">03</text>
+<text x="86" y="86" fill="#f1f5ff" font-size="52" font-weight="700" letter-spacing="-1.5">BriefReady</text>
+<text x="88" y="128" fill="#c0cce5" font-size="24">Next.js  /  Gemini  /  Supabase</text></g><g class="lift" style="animation-delay:-0.0s"><g transform="translate(807 162)" fill="#53469f" stroke="#53469f" stroke-width=".9"><path d="M0 0l-123 -61.5v-6l123 61.5Z" fill-opacity=".65"/><path d="M0 0l81 -40.5v-6l-81 40.5Z" fill-opacity=".3"/><path d="M0 -6l-123 -61.5 81 -40.5 123 61.5Z"/></g></g><g class="lift" style="animation-delay:-0.57s"><g transform="translate(807 143)" fill="#8970c7" stroke="#8970c7" stroke-width=".9"><path d="M0 0l-123 -61.5v-6l123 61.5Z" fill-opacity=".65"/><path d="M0 0l81 -40.5v-6l-81 40.5Z" fill-opacity=".3"/><path d="M0 -6l-123 -61.5 81 -40.5 123 61.5Z"/></g></g><g class="lift" style="animation-delay:-1.14s"><g transform="translate(807 124)" fill="#d8caff" stroke="#d8caff" stroke-width=".9"><path d="M0 0l-123 -61.5v-6l123 61.5Z" fill-opacity=".65"/><path d="M0 0l81 -40.5v-6l-81 40.5Z" fill-opacity=".3"/><path d="M0 -6l-123 -61.5 81 -40.5 123 61.5Z"/></g></g><g class="lift" style="animation-delay:-1.14s"><path d="M737 58l49 24m-63 -16l76 38m-59 -44l34 17" stroke="#6951aa" stroke-width="5"/></g></g></svg>

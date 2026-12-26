@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="230" height="190" viewBox="0 0 230 190"><title>YOLO</title>
+<style>@media(prefers-reduced-motion:no-preference){.bezel{animation:spin 12s linear infinite}.glint{animation:pulse 2.6s ease-in-out infinite alternate}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{to{opacity:.25;transform:scale(.86)}}</style>
+<defs><linearGradient id="metal" x2=".6" y2="1"><stop stop-color="white"/><stop offset=".28" stop-color="#5eeac5"/><stop offset=".6" stop-color="#344064"/><stop offset=".92" stop-color="#5eeac5"/></linearGradient>
+<radialGradient id="light"><stop stop-color="#5eeac5" stop-opacity=".5"/><stop offset="1" stop-color="#5eeac5" stop-opacity="0"/></radialGradient></defs>
+<rect width="230" height="190" rx="18" fill="#0b1020"/>
+<g transform="translate(115 77)"><circle r="82" fill="url(#light)"/>
+<path d="M-47 33l-11 39 22 -9 14 11 11 -39M47 33l11 39 -22 -9 -14 11 -11 -39" fill="url(#metal)"/>
+<circle r="56" cy="5" fill="#050815"/><circle r="56" fill="url(#metal)"/><circle r="48" fill="#101937"/>
+<circle class="bezel" r="44" stroke="#5eeac5" stroke-width="2" stroke-dasharray="20 6 2 6" fill="none"/>
+<g fill="none" stroke="#5eeac5" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M-18 19L13 -12M-22 2L-5 -15L26 -25L17 6L0 23L-1 7Z"/><circle cx="10" cy="-9" r="4"/><path d="M-27 11l-5 5M-10 27l-5 5"/></g>
+<g transform="translate(42 -38)"><path class="glint" d="M0 -16L3 -3 15 0 3 3 0 16 -3 3 -15 0 -3 -3Z" fill="white"/></g>
+</g><text x="115" y="174" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="20" fill="#f4f6ff">YOLO</text></svg>

@@ -1,0 +1,34 @@
+name: Public contribution calendar
+on:
+  schedule:
+    - cron: "37 18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: profile-calendar
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - name: Get the renderer from this commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api "repos/$GITHUB_REPOSITORY/contents/activity.py?ref=$GITHUB_SHA" -H "Accept: application/vnd.github.raw+json" > activity.py
+      - name: Draw the signed-out calendar
+        run: python3 activity.py
+      - name: Update the graph only if its data changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          endpoint="repos/$GITHUB_REPOSITORY/contents/activity.svg"
+          previous=$(gh api "$endpoint?ref=$GITHUB_SHA" --jq .sha)
+          if [[ "$(git hash-object activity.svg)" == "$previous" ]]; then
+            echo "Calendar is current."
+            exit 0
+          fi
+          jq -n --arg sha "$previous" --rawfile svg activity.svg '{message:"docs: refresh public contribution calendar",sha:$sha,content:($svg|@base64)}' | gh api "$endpoint" -X PUT --input - --jq .commit.html_url
