@@ -23,7 +23,7 @@ I'm currently looking for **software engineering internships** where I can contr
 
 **[EcoPark Vision](https://github.com/Jeevanmgowda/Ecopark-Vision-Smart-Parking)** · Replay a parking lot recording and compare the predicted occupancy with the original frames. Drivers, staff and entrance displays share the same space count.
 
-[Source code](https://github.com/Jeevanmgowda/Ecopark-Vision-Smart-Parking) · [Browse camera samples](https://ecopark-vision-smart-parking-2.vercel.app/?library=1)
+[Source code](https://github.com/Jeevanmgowda/Ecopark-Vision-Smart-Parking) · [Open app](https://ecopark-vision-smart-parking-2.vercel.app/)
 
 [![BriefReady · Next.js  /  Gemini  /  Supabase](./briefready.svg)](https://github.com/Jeevanmgowda/HackVortex_BreifReady)
 
