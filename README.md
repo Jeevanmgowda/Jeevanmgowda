@@ -17,25 +17,25 @@ I'm currently looking for **software engineering internships** where I can contr
 
 **[IPOLENS](https://github.com/Jeevanmgowda/Ipolens)** · Follow Indian IPOs from subscription to allotment. The server caches market quotes and supports a simulated feed for developers without a broker account.
 
-[Source code](https://github.com/Jeevanmgowda/Ipolens) · [Open app · sign-in required](https://ipolens-nu.vercel.app/)
+[Source code](https://github.com/Jeevanmgowda/Ipolens) · [Open app · sign-in required](https://ipolens.onrender.com/)
 
 [![EcoPark Vision · Python  /  OpenCV  /  ONNX](./ecopark-vision.svg)](https://github.com/Jeevanmgowda/Ecopark-Vision-Smart-Parking)
 
 **[EcoPark Vision](https://github.com/Jeevanmgowda/Ecopark-Vision-Smart-Parking)** · Replay a parking lot recording and compare the predicted occupancy with the original frames. Drivers, staff and entrance displays share the same space count.
 
-[Source code](https://github.com/Jeevanmgowda/Ecopark-Vision-Smart-Parking) · [Browse camera samples](https://ecopark-vision-smart-parking.vercel.app/?library=1)
+[Source code](https://github.com/Jeevanmgowda/Ecopark-Vision-Smart-Parking) · [Browse camera samples](https://ecopark-vision-smart-parking-2.vercel.app/?library=1)
 
 [![BriefReady · Next.js  /  Gemini  /  Supabase](./briefready.svg)](https://github.com/Jeevanmgowda/HackVortex_BreifReady)
 
 **[BriefReady](https://github.com/Jeevanmgowda/HackVortex_BreifReady)** · Turn a client message into a brief that quotes the evidence for each requirement. I led the hackathon team and worked on UX and research.
 
-[Source code](https://github.com/Jeevanmgowda/HackVortex_BreifReady) · [Try a sample](https://hack-vortex-breif-ready.vercel.app/)
+[Source code](https://github.com/Jeevanmgowda/HackVortex_BreifReady) · [Try a sample](https://briefready-hnjr.onrender.com/)
 
 [![BookNFeast · Node.js  /  Express  /  PostgreSQL](./booknfeast.svg)](https://github.com/Jeevanmgowda/BookNFeast)
 
 **[BookNFeast](https://github.com/Jeevanmgowda/BookNFeast)** · Reserve a room and a dinner table for the same stay. A shared Express API checks availability for guests booking online and staff working at reception.
 
-[Source code](https://github.com/Jeevanmgowda/BookNFeast) · [Explore guest portal](https://booknfeast.vercel.app/)
+[Source code](https://github.com/Jeevanmgowda/BookNFeast) · [Explore guest portal](https://booknfeast-9s17.onrender.com/)
 
 ## Tech stack
 
