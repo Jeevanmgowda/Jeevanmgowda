@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 415" width="1200" height="415" role="img" aria-label="980 public contributions from 2025-12-28 to 2026-12-31">
-<title>980 public contributions from 2025-12-28 to 2026-12-31</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 415" width="1200" height="415" role="img" aria-label="993 public contributions from 2025-12-28 to 2027-01-02">
+<title>993 public contributions from 2025-12-28 to 2027-01-02</title>
 <style>text{font-family:Segoe UI,Arial,sans-serif;fill:#b6c6ee}@media(prefers-reduced-motion:no-preference){.bar{transform-box:fill-box;transform-origin:bottom;animation:rise .9s cubic-bezier(.2,.7,.3,1) backwards}}@keyframes rise{from{transform:scaleY(.72);opacity:.75}to{transform:scaleY(1);opacity:1}}</style>
 <rect width="1200" height="415" rx="26" fill="#090d1b"/>
 <text x="42" y="52" font-size="23" letter-spacing="3">PUBLIC ACTIVITY</text>
-<text x="42" y="112" font-size="46" font-weight="700" style="fill:white">980 contributions</text>
-<text x="42" y="154" font-size="25">28 Dec 2025 – 31 Dec 2026</text>
+<text x="42" y="112" font-size="46" font-weight="700" style="fill:white">993 contributions</text>
+<text x="42" y="154" font-size="25">28 Dec 2025 – 02 Jan 2027</text>
 <g transform="translate(128 228)"><title>2025-12-28 · 0</title><g ><path fill="#11192b" d="M0 0h17v-3H0Z"/><path fill="#151e35" d="M17 0l10 -10v-3l-10 10Z"/><path fill="#1c2741" d="M0 -3h17l10 -10H10Z"/></g></g>
 <g transform="translate(116 240)"><title>2025-12-29 · 0</title><g ><path fill="#11192b" d="M0 0h17v-3H0Z"/><path fill="#151e35" d="M17 0l10 -10v-3l-10 10Z"/><path fill="#1c2741" d="M0 -3h17l10 -10H10Z"/></g></g>
 <g transform="translate(104 252)"><title>2025-12-30 · 0</title><g ><path fill="#11192b" d="M0 0h17v-3H0Z"/><path fill="#151e35" d="M17 0l10 -10v-3l-10 10Z"/><path fill="#1c2741" d="M0 -3h17l10 -10H10Z"/></g></g>
@@ -386,6 +386,8 @@
 <g transform="translate(1092 252)"><title>2026-12-29 · 2</title><g class="bar" style="animation-delay:728ms"><path fill="#293d71" d="M0 0h17v-41H0Z"/><path fill="#374f90" d="M17 0l10 -10v-41l-10 10Z"/><path fill="#506ea8" d="M0 -41h17l10 -10H10Z"/></g></g>
 <g transform="translate(1080 264)"><title>2026-12-30 · 0</title><g ><path fill="#11192b" d="M0 0h17v-3H0Z"/><path fill="#151e35" d="M17 0l10 -10v-3l-10 10Z"/><path fill="#1c2741" d="M0 -3h17l10 -10H10Z"/></g></g>
 <g transform="translate(1068 276)"><title>2026-12-31 · 0</title><g ><path fill="#11192b" d="M0 0h17v-3H0Z"/><path fill="#151e35" d="M17 0l10 -10v-3l-10 10Z"/><path fill="#1c2741" d="M0 -3h17l10 -10H10Z"/></g></g>
+<g transform="translate(1056 288)"><title>2027-01-01 · 13</title><g class="bar" style="animation-delay:728ms"><path fill="#5744c8" d="M0 0h17v-94H0Z"/><path fill="#7861e4" d="M17 0l10 -10v-94l-10 10Z"/><path fill="#a297ff" d="M0 -94h17l10 -10H10Z"/></g></g>
+<g transform="translate(1044 300)"><title>2027-01-02 · 0</title><g ><path fill="#11192b" d="M0 0h17v-3H0Z"/><path fill="#151e35" d="M17 0l10 -10v-3l-10 10Z"/><path fill="#1c2741" d="M0 -3h17l10 -10H10Z"/></g></g>
 <text x="42" y="387" font-size="21">One column per week · Height uses a logarithmic scale</text>
 <rect x="838" y="367" width="30" height="22" rx="4" fill="#1c2741"/>
 <rect x="877" y="367" width="30" height="22" rx="4" fill="#506ea8"/>
